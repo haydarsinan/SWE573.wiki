@@ -5,4 +5,4 @@ Welcome to the SWE573 wiki!
 * [Git](https://github.com/haydarsinan/SWE573/wiki/Research)
 * [Wikidata](https://github.com/haydarsinan/SWE573/wiki/Research)
 ## Software Development Processes
-* [Project Software Requirements]()
+* [Project Software Requirements](https://github.com/haydarsinan/SWE573/edit/main/requirements.md)
