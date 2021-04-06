@@ -1,1 +1,8 @@
 Welcome to the SWE573 wiki!
+
+# Wiki Index
+## Research
+* [Git](https://github.com/haydarsinan/SWE573/wiki/Research)
+* [Wikidata](https://github.com/haydarsinan/SWE573/wiki/Research)
+## Software Development Processes
+* [Project Software Requirements]()
