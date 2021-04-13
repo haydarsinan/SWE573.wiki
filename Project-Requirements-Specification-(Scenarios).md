@@ -53,7 +53,6 @@
 2. Users should be warned if the tag is already written before.
 3. Tag list should show also related articles when they are tagged.
 
-### User Scenarios
 #### 3. Scenario 3: The User who is a doctor add semantic tags to articles
 
 ##### 3.1. User Characteristics and Persona
