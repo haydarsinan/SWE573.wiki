@@ -2,11 +2,11 @@
 #### 1. Scenario 1: The User who is a doctor search for a medical term related to a specific word(s)
 
 ##### 1.1. User Characteristics and Persona
-- *Ayşe is a doctor in American Hospital. He is 35 years old female.*
-- *She is very familiar with Medical Domain, especially in the dermatology field of medicine.*
-- *However, her technological background is so strong, likes to do research on electronic sources since her university years.*
-- *She uses very different electronic sources for his personal development and also to solve rare cases of her patients*
-- *She wants to search the term "covid19's effects on the skin". 
+- Ayşe is a doctor in American Hospital. He is 35 years old female.
+- She is very familiar with Medical Domain, especially in the dermatology field of medicine.
+- However, her technological background is so strong, likes to do research on electronic sources since her university years.
+- She uses very different electronic sources for his personal development and also to solve rare cases of her patients*
+- She wants to search the term "covid19's effects on the skin". 
 
 ##### 1.2. Preconditions
 1. Ayşe has already logged in to the system.
@@ -28,11 +28,11 @@
 #### 2. Scenario 2: The User who is a doctor create tags which is a medical term related to a specific word(s) like the left amygdala
 
 ##### 2.1. User Characteristics and Persona
-- *Ayşe is a doctor in American Hospital. He is 35 years old female.*
-- *She is very familiar with Medical Domain, especially in the dermatology field of medicine.*
-- *However, her technological background is so strong, likes to do research on electronic sources since her university years.*
-- *She uses very different electronic sources for his personal development and also to solve rare cases of her patients*
-- *She wants to add the term "covid-19 and skin cancer". 
+- Ayşe is a doctor in American Hospital. He is 35 years old female.
+- She is very familiar with Medical Domain, especially in the dermatology field of medicine.
+- However, her technological background is so strong, likes to do research on electronic sources since her university years.
+- She uses very different electronic sources for his personal development and also to solve rare cases of her patients
+- She wants to add the term "covid-19 and skin cancer". 
 
 ##### 2.2. Preconditions
 1. Ayşe has already logged in to the system.
@@ -57,11 +57,11 @@
 #### 3. Scenario 3: The User who is a doctor add semantic tags to articles
 
 ##### 3.1. User Characteristics and Persona
-- *Ayşe is a doctor in American Hospital. He is 35 years old female.*
-- *She is very familiar with Medical Domain, especially in the dermatology field of medicine.*
-- *However, her technological background is so strong, likes to do research on electronic sources since her university years.*
-- *She uses very different electronic sources for his personal development and also to solve rare cases of her patients*
-- *She wants to add the term "covid19's effects on the skin" to an article as a tag. 
+- Ayşe is a doctor in American Hospital. He is 35 years old female.
+- She is very familiar with Medical Domain, especially in the dermatology field of medicine.
+- However, her technological background is so strong, likes to do research on electronic sources since her university years.
+- She uses very different electronic sources for his personal development and also to solve rare cases of her patients
+- She wants to add the term "covid19's effects on the skin" to an article as a tag. 
 
 ##### 3.2. Preconditions
 1. Ayşe has already logged in to the system.
