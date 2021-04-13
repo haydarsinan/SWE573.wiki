@@ -12,3 +12,10 @@
 |  **Task** | **Duration**  |  **Type of Work** |
 |---|---|---|
 | Software Requirement Specification | 480 min | Documentation |
+
+
+## **Week 3:**
+|  **Task** | **Duration**  |  **Type of Work** |
+|---|---|---|
+| Write 3 Scenarios | 90 min | Documentation |
+| Prepare Mock-ups for 3 Scenarios | 180 min | Documentation/Pre-design |
