@@ -19,3 +19,9 @@
 |---|---|---|
 | Write 3 Scenarios | 90 min | Documentation |
 | Prepare Mock-ups for 3 Scenarios | 180 min | Documentation/Pre-design |
+
+## **Week 8:**
+|  **Task** | **Duration**  |  **Type of Work** |
+|---|---|---|
+| Implementation | 6.000 min | Implementation |
+| Test and Deployment | 2.000 min | Implementation/Test |
